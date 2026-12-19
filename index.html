@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#fff7f3" />
+    <title>A little surprise for Kittu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <main>
+      <section id="waiting" class="screen waiting">
+        <div class="hero">
+          <div class="spark s1">✳</div>
+          <div class="spark s2">✦</div>
+          <p class="eyebrow">
+            <span></span> A LITTLE SOMETHING IS COMING <span></span>
+          </p>
+          <h1>For my<br /><em>dearest KITTU</em></h1>
+          <div class="countdown" aria-label="Time until the surprise">
+            <div><strong id="days">00</strong><small>DAYS</small></div>
+            <b>:</b>
+            <div><strong id="hours">00</strong><small>HOURS</small></div>
+            <b>:</b>
+            <div><strong id="minutes">00</strong><small>MINUTES</small></div>
+            <b>:</b>
+            <div><strong id="seconds">00</strong><small>SECONDS</small></div>
+          </div>
+        </div>
+        <div class="ribbon ribbon-left" aria-hidden="true">♡</div>
+        <div class="ribbon ribbon-right" aria-hidden="true">✿</div>
+      </section>
+      <section id="gift-page" class="screen gift-page" hidden>
+        <div class="gift-content">
+          <h1>Hey Kittu! <em>Open It!</em></h1>
+          <button
+            id="open-gift"
+            class="gift-button"
+            aria-label="Open your birthday gift"
+          >
+            <span class="gift-sparkle gift-sparkle-one" aria-hidden="true"
+              >✦</span
+            ><span class="gift-sparkle gift-sparkle-two" aria-hidden="true"
+              >✳</span
+            ><span class="gift-box" aria-hidden="true"
+              ><span class="gift-lid"
+                ><span class="gift-bow gift-bow-left"></span
+                ><span class="gift-bow gift-bow-right"></span
+                ><span class="gift-ribbon-lid"></span></span
+              ><span class="gift-body"
+                ><span class="gift-ribbon"></span
+                ><span class="gift-heart">♡</span></span
+              ></span
+            >
+          </button>
+          <p class="gift-hint">TAP YOUR GIFT TO OPEN &nbsp; ♡</p>
+        </div>
+      </section>
+      <section id="celebration" class="screen celebration" hidden>
+        <div class="confetti" aria-hidden="true"></div>
+        <div class="balloons" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <div class="celebrate-content">
+          <p class="eyebrow">✦ &nbsp; IT'S FINALLY YOUR DAY &nbsp; ✦</p>
+          <h1>Happy Birthday,<br /><em>Kittu!</em></h1>
+          <p class="intro">
+            Many many happy returns of the day.<br />May God bless you, my love.
+            ♡
+          </p>
+          <div class="door-wrap">
+            <p>A LITTLE SURPRISE IS WAITING INSIDE🫣</p>
+            <button class="door" id="door" aria-label="Open the surprise door">
+              <span class="door-arch"
+                ><span class="door-window">♡</span><span class="knob"></span
+              ></span></button
+            ><span class="tap">tap the door to enter</span>
+          </div>
+        </div>
+        <canvas id="fireworks" aria-hidden="true"></canvas>
+      </section>
+      <section id="room" class="screen room" hidden>
+        <div class="room-top">
+          <button id="back">BACK TO THE SURPRISE</button>
+        </div>
+        <div class="room-heading">
+          <h1>Kittu's <em>Gallery</em></h1>
+        </div>
+        <div class="photos" id="photos"></div>
+        <div class="postbox-section">
+          <h2>Heyy wait! <em>Check the Envelope</em></h2>
+          <button
+            id="open-letter"
+            class="postbox-button"
+            aria-label="Open Kittu's letter"
+          >
+            <span class="envelope" aria-hidden="true"
+              ><span class="envelope-letter">♡</span
+              ><span class="envelope-flap"></span
+              ><span class="envelope-front"></span
+              ><span class="envelope-seal">♡</span></span
+            >
+          </button>
+          <span class="tap">tap the envelope to open your letter</span>
+        </div>
+      </section>
+      <section id="letter-page" class="screen keepsake-page" hidden>
+        <div class="room-top">
+          <button id="letter-back">BACK TO THE GALLERY</button>
+        </div>
+        <div class="keepsake-heading">
+          <h1>A letter for <em>my Kittu</em></h1>
+        </div>
+        <div class="letter-frame">
+          <div class="letter-paper">
+            <div id="letter-placeholder" class="letter-placeholder">
+              <span>♡</span>
+              <p>My dearest Kittu,</p>
+              <p>A little letter is waiting to be placed here.</p>
+              <p class="signature">With all my love ♡</p>
+            </div>
+            <img id="letter-image" alt="A personal letter for Kittu" hidden />
+          </div>
+          <span class="letter-seal" aria-hidden="true">♡</span>
+        </div>
+        <div class="next-surprise">
+          <p>Heyy Wait!!...</p>
+          <button class="surprise-button" id="open-video">
+            Wanna see someone?
+            <span class="curious-eyes" aria-hidden="true"
+              ><span class="eye"><span></span></span
+              ><span class="eye"><span></span></span
+            ></span>
+          </button>
+        </div>
+      </section>
+      <section id="video-page" class="screen keepsake-page video-page" hidden>
+        <div class="room-top">
+          <button id="video-back">BACK TO YOUR LETTER</button>
+        </div>
+        <div class="keepsake-heading">
+          <h1>Heyy look!! <em>Billu</em> is here 😁</h1>
+        </div>
+        <div class="video-frame">
+          <div id="video-placeholder" class="video-placeholder">
+            <span class="play-symbol" aria-hidden="true">▶</span>
+            <p>A special little video goes here</p>
+            <span>MADE WITH LOVE FOR KITTU</span>
+          </div>
+          <video
+            id="surprise-video"
+            controls
+            playsinline
+            preload="metadata"
+            hidden
+          >
+            Your browser does not support video playback.
+          </video>
+        </div>
+        <div class="spin-section">
+          <h2>Give the wheel a spin, <em>birthday girl</em>🫣</h2>
+          <div class="wheel-wrap">
+            <div class="wheel-pointer" aria-hidden="true"></div>
+            <div class="wheel" id="wheel">
+              <span class="wheel-more">Wanna more<br />surprise</span
+              ><span class="wheel-enough">Enough</span
+              ><span class="wheel-hub">✦</span>
+            </div>
+          </div>
+          <button id="spin-button" class="surprise-button">
+            Spin the wheel
+          </button>
+          <div id="spin-result" class="spin-result" hidden aria-live="polite">
+            <p>Congratulations<br /><em>My Shri Sona😍</em></p>
+            <button id="enter-party" class="surprise-button">
+              One more surprise yaayyy!😍
+            </button>
+          </div>
+        </div>
+      </section>
+      <section id="party-page" class="screen party-page" hidden>
+        <div class="room-top">
+          <button id="party-back">BACK TO THE VIDEO</button>
+        </div>
+        <div class="party-heading">
+          <h1>IT'S PARTY TIME! 🥳</h1>
+          <p>HAPPY HAPPY HAPPY, TING TING TING TING TING TING 😌</p>
+        </div>
+        <div class="scene-shell">
+          <div
+            id="party-scene"
+            aria-label="A 3D birthday cake surrounded by dancing pandas"
+          ></div>
+          <p id="scene-error" class="scene-error" hidden>
+            Sorry, this browser couldn't open the 3D scene. Try a browser with
+            WebGL enabled.
+          </p>
+          <aside id="debu-note" class="debu-note" hidden aria-live="polite">
+            <span class="note-heart" aria-hidden="true">♡</span>
+            <p class="eyebrow">A LITTLE SLICE OF LOVE</p>
+            <h2>This slice is for <em>Debu</em></h2>
+            <p>Wanna send him this?</p>
+            <p>If yes, here is his contact info 😃</p>
+            <div class="contact-options">
+              <a
+                id="debu-whatsapp"
+                class="contact-link"
+                aria-label="Send Debu a WhatsApp message"
+                target="_blank"
+                rel="noopener noreferrer"
+                hidden
+                ><svg viewBox="0 0 32 32" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    d="M16 3a12.7 12.7 0 0 0-11 19.1L3.3 29l7-1.8A12.8 12.8 0 1 0 16 3Zm0 23.2c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4A10.5 10.5 0 1 1 16 26.2Zm5.8-7.8c-.3-.1-1.9-.9-2.2-1-.3-.1-.5-.1-.7.2s-.8 1-1 1.2c-.2.2-.4.2-.7.1-1.8-.9-3-1.7-4.2-3.7-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.1 3.1 1.3 3.3c.1.2 2.2 3.4 5.4 4.7 2 .9 2.8.9 3.8.7 1.2-.2 1.9-.8 2.1-1.5.2-.7.2-1.3.1-1.5-.1-.2-.3-.3-.5-.4Z"
+                  /></svg
+                ><span>WhatsApp</span></a
+              ><span id="whatsapp-pending" class="contact-pending"
+                ><svg viewBox="0 0 32 32" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    d="M16 3a12.7 12.7 0 0 0-11 19.1L3.3 29l7-1.8A12.8 12.8 0 1 0 16 3Zm0 23.2c-1.9 0-3.7-.5-5.3-1.5l-.4-.2-4.1 1.1 1.1-4-.3-.4A10.5 10.5 0 1 1 16 26.2Zm5.8-7.8c-.3-.1-1.9-.9-2.2-1-.3-.1-.5-.1-.7.2s-.8 1-1 1.2c-.2.2-.4.2-.7.1-1.8-.9-3-1.7-4.2-3.7-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.1 3.1 1.3 3.3c.1.2 2.2 3.4 5.4 4.7 2 .9 2.8.9 3.8.7 1.2-.2 1.9-.8 2.1-1.5.2-.7.2-1.3.1-1.5-.1-.2-.3-.3-.5-.4Z"
+                  />
+                </svg>
+                WhatsApp</span
+              ><a
+                id="debu-call"
+                class="contact-link"
+                aria-label="Call Debu"
+                hidden
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.36 2.3.55 3.6.55a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.19 2.5.55 3.6a1 1 0 0 1-.25 1l-2.2 2.2Z"
+                  /></svg
+                ><span>Call</span></a
+              ><span id="call-pending" class="contact-pending"
+                ><svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    fill="currentColor"
+                    d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.36 2.3.55 3.6.55a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.19 2.5.55 3.6a1 1 0 0 1-.25 1l-2.2 2.2Z"
+                  />
+                </svg>
+                Call</span
+              >
+            </div>
+          </aside>
+        </div>
+        <div class="party-controls">
+          <p id="party-instruction" aria-live="polite">
+            Make a wish, then blow out your candles
+          </p>
+          <button class="surprise-button" id="blow-button">
+            Blow out the candles</button
+          ><button class="surprise-button" id="cut-button" hidden>
+            Cut the cake</button
+          ><button class="music-toggle" id="music-button" hidden>
+            ♫ Play birthday music
+          </button>
+        </div>
+
+        <audio id="birthday-music" loop preload="none"></audio>
+      </section>
+    </main>
+    <dialog id="pass-dialog">
+      <form id="pass-form">
+        <button class="close" type="button" aria-label="Close">×</button>
+        <div class="modal-icon">♡</div>
+        <p class="eyebrow">A VERY SERIOUS SECURITY CHECK</p>
+        <h2>Knock, knock!</h2>
+        <label for="passcode">ENTER PASSWORD</label
+        ><input
+          id="passcode"
+          autocomplete="off"
+          placeholder="Your answer here"
+          required
+        />
+        <p class="hint">Hint: What do I call my favorite person?</p>
+        <p id="error" class="error" role="alert"></p>
+        <button class="submit" type="submit">Let me in 😉</button>
+      </form>
+    </dialog>
+    <script src="three.min.js"></script>
+    <script src="script.js"></script>
+    <script src="party.js"></script>
+  </body>
+</html>
