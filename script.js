@@ -4,7 +4,7 @@ const SECRET_WORD = "kittu";
 const PREVIEW_SURPRISE = false;
 // Add files under dist, then enter their paths here.
 const LETTER_IMAGE = ""; // Example: "photos/letter.jpg"
-const SURPRISE_VIDEO = "videos/2208009_Debajit_Paul.mp4"; // Example: "videos/surprise.mp4"
+const SURPRISE_VIDEO = "videos/birthday-compatible.m4v"; // Example: "videos/surprise.mp4"
 const MEMORIES = [
   { src: "photos/little_kittu.jpeg", caption: "Little Kittu" },
   { src: "photos/little_kittu_2.0.jpg", caption: "Little Kittu 2.0" },
